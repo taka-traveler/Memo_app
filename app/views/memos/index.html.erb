@@ -1,0 +1,13 @@
+<h1>メモ一覧</h1>
+
+<%= link_to "新規メモ作成", new_memo_path %>
+
+<ul class="memo-list">
+  <% @memos.each do |memo| %>
+    <li>
+      <%= link_to memo.title, memo_path(memo) %>
+    </li>
+  <% end %>
+</ul>
+
+

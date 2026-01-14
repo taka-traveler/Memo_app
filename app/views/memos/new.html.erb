@@ -1,0 +1,26 @@
+<h1>新規メモ</h1>
+<% if @memo.errors.any? %>
+  <ul>
+    <% @memo.errors.full_messages.each do |message| %>
+      <li><%= message %></li>
+    <% end %>
+  </ul>
+<% end %>
+
+
+<%= form_with model: @memo do |f| %>
+  <div>
+    <%= f.label :title, "タイトル" %><br>
+    <%= f.text_field :title %>
+  </div>
+
+  <div>
+    <%= f.label :content, "内容" %><br>
+    <%= f.text_area :content %>
+  </div>
+
+  <%= f.submit "保存" %>
+  
+<% end %>
+
+<%= link_to "一覧に戻る", memos_path %>

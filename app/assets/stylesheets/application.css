@@ -1,0 +1,161 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+/* エラーメッセージ全体 */
+.error-messages {
+    border: 1px solid #e53935;
+    background-color: #ffebee;
+    color: #b71c1c;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* 見出し */
+.error-messages h2 {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+/* リスト */
+.error-messages ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* 各エラー */
+.error-messages li {
+    font-size: 14px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    background-color: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #1565c0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.memo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.memo-list li {
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.memo-list li a {
+    text-decoration: none;
+    color: #1976d2;
+    font-weight: 500;
+}
+
+.memo-list li a:hover {
+    text-decoration: underline;
+}
+
+.memo-content {
+    white-space: pre-wrap;
+    margin: 20px 0;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+.actions {
+    margin-top: 20px;
+}
+
+.actions a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.actions .edit {
+    background-color: #4caf50;
+    color: white;
+}
+
+.actions .delete {
+    background-color: #e53935;
+    color: white;
+}
+
+.actions .back {
+    background-color: #9e9e9e;
+    color: white;
+}
